@@ -3,4 +3,4 @@
 ## Certificate Program in Data Analyst
 Issued by NASSCOM, December 2026
 
-[View certificate](NASSCOM_Certificate.pdf)
+[View NASSCOM Certificate](NASSCOM_Certificate.pdf)
