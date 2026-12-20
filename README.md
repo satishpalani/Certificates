@@ -8,7 +8,7 @@ Issued by NASSCOM, December 2026
 ## Data Analyst Programme – Certificate of Completion
 Issued by ExcelR, September 2026
 
-[View Certificate of Completion](Data%20Analyst%20Course%20Completion.pdf)
+[View Data Analyst - Certificate of Completion](Data%20Analyst%20Course%20Completion.pdf)
 
 ## Data Analyst – Certificate of Internship
 Issued by Aivariant, May 2026 – November 2026
